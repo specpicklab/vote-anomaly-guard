@@ -1,0 +1,43 @@
+{
+  "name": "vote-anomaly-guard",
+  "version": "1.0.0",
+  "description": "Zero-dependency voting burst anomaly detector: sliding-window concentration, peer baseline ratio, interval regularity (CV + entropy) and ok/warn/burst severity — a flag, not a ban.",
+  "keywords": [
+    "voting",
+    "vote-integrity",
+    "anomaly-detection",
+    "burst-detection",
+    "contest",
+    "event-analytics",
+    "zero-dependency",
+    "cli"
+  ],
+  "license": "MIT",
+  "author": "BAEKON",
+  "type": "module",
+  "main": "./src/detect.js",
+  "exports": {
+    ".": "./src/detect.js",
+    "./csv": "./src/csv.js",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "vote-anomaly-guard": "./bin/cli.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "demo",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "demo": "node bin/cli.js demo/sample_votes.csv --tz-offset 540",
+    "demo:json": "node bin/cli.js demo/sample_votes.csv --json",
+    "demo:generate": "node demo/generate_sample.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

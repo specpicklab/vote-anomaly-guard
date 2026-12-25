@@ -1,0 +1,28 @@
+# dependencies
+node_modules/
+
+# logs & runtime
+*.log
+npm-debug.log*
+coverage/
+.nyc_output/
+
+# environment / secrets — never commit
+.env
+.env.*
+*.pem
+*.key
+.secrets/
+
+# editors & OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# local scratch
+tmp/
+*.tmp
+
+# internal posting draft — kept in the working folder only, not part of the public repo
+SHOW_GN_DRAFT.md
